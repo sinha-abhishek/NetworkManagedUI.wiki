@@ -23,18 +23,18 @@ This wiki shows an example on how to use this library. We will use a LoginActivi
 * Step 3: Open the activity_login.xml and make the following changes
 
  **a) Add an id to root LinearLayout element so that we can access it from the code easily
-    LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:gravity="center_horizontal"
-    android:orientation="vertical"
-    android:paddingBottom="@dimen/activity_vertical_margin"
-    android:paddingLeft="@dimen/activity_horizontal_margin"
-    android:paddingRight="@dimen/activity_horizontal_margin"
-    android:paddingTop="@dimen/activity_vertical_margin"
-    android:id="@+id/viewParent"
-    tools:context="com.abhishek.networkexample.examplenetwork.LoginActivity">
+        LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:gravity="center_horizontal"
+       android:orientation="vertical"
+       android:paddingBottom="@dimen/activity_vertical_margin"
+       android:paddingLeft="@dimen/activity_horizontal_margin"
+       android:paddingRight="@dimen/activity_horizontal_margin"
+       android:paddingTop="@dimen/activity_vertical_margin"
+       android:id="@+id/viewParent"
+       tools:context="com.abhishek.networkexample.examplenetwork.LoginActivity">
  
  **b) Now to mark the Sign in button as network dependent add the tag 'networkdependent'
 
