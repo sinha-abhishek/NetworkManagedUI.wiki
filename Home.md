@@ -22,7 +22,8 @@ This wiki shows an example on how to use this library. We will use a LoginActivi
 * Step 2: Import the aar file into your workspace and add it as a dependency to your project
 * Step 3: Open the activity_login.xml and make the following changes
 
- **a) Add an id to root LinearLayout element so that we can access it from the code easily
+ a) Add an id to root LinearLayout element so that we can access it from the code easily
+
         LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:tools="http://schemas.android.com/tools"
        android:layout_width="match_parent"
