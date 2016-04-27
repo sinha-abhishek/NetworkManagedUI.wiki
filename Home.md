@@ -39,7 +39,7 @@ This wiki shows an example on how to use this library. We will use a LoginActivi
  
  **b) Now to mark the Sign in button as network dependent add the tag 'networkdependent'
 
-    <Button
+        <Button
                 android:id="@+id/email_sign_in_button"
                 style="?android:textAppearanceSmall"
                 android:layout_width="match_parent"
